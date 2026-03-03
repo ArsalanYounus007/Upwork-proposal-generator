@@ -1,0 +1,4 @@
+.env
+*/__pycache__/*
+src/prompts/__pycache__/*
+src/llm_providers/__pycache__/*
